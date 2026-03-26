@@ -1,0 +1,21 @@
+id,nombre,categoria,precio,stock
+1,Laptop Pro 15,Electronica,1200,15
+2,Mouse Ergonomico,Accesorios,25,50
+3,Teclado Mecanico RGB,Accesorios,45,30
+4,Monitor 27" 4K,Electronica,300,10
+5,Auriculares Noise Cancelling,Audio,80,25
+6,Disco Duro Externo 2TB,Almacenamiento,90,40
+7,Memoria USB 64GB,Almacenamiento,15,100
+8,Silla Gaming,Muebles,250,5
+9,Webcam HD 1080p,Video,60,20
+10,Microfono Condensador,Audio,110,12
+11,Alfombrilla XL,Accesorios,20,60
+12,Hub USB-C 7-en-1,Accesorios,35,45
+13,Router Wi-Fi 6,Redes,150,18
+14,Tarjeta Grafica RTX,Componentes,600,7
+15,Fuente de Poder 750W,Componentes,115,22
+16,Impresora Laser,Oficina,180,8
+17,Altavoces Bluetooth,Audio,55,35
+18,Cable HDMI 2.1,Cables,12,80
+19,Soporte para Monitor,Muebles,40,15
+20,Pasta Termica,Componentes,10,120
